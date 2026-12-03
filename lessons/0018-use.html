@@ -1,113 +1,348 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>第18课　按问题选择取用思路</title><link rel="stylesheet" href="../assets/course.css"><link rel="stylesheet" href="../assets/assessment.css">
-<script src="../assets/assessment.js" defer></script></head><body><main>
-<header><p><a href="../outputs/八字分析课程-首页.html">课程首页</a></p><h1>第18课　按问题选择取用思路</h1></header>
-<div class="callout" data-gate><p>先通过<a href="foundation-exam.html">基础阶段考试</a>，本浏览器才会开放本课。</p></div><div data-advanced hidden><section><h2>学习目标</h2><p>同一盘分别检查扶抑、调候和通关，说明每种结论的条件。</p></section>
-<section><h2>前置知识</h2><p>第8–10课旺衰及第16–17课作用链与格局候选。</p></section>
-<section><h2>概念解释</h2><p><strong>取用</strong>是选择传统分析中承担某项作用的因素。<strong>用神</strong>随口径改变含义。《子平真诠》的月令取格语境重在月令所用的结构角色。现代入门常用它指处理全局某个问题的关键因素。本课写明具体目标和候选，避免把两种含义互换。<strong>喜忌</strong>在本课指某一因素对指定目标可能有利或有碍，随条件变化。</p><dl><dt><strong>扶抑</strong></dt><dd>针对日主明显偏弱或偏强，分别检查生扶，或泄、耗、制的候选。依据来自第9课证据表；强弱待定时暂缓。</dd><dt><strong>调候</strong></dt><dd>针对传统季节模型中的寒暖燥湿。比如寒重时检查火能否发挥温暖作用，并核查火的根与制约。各家查表与优先次序不同；气候比喻用于体系内部。</dd><dt><strong>通关</strong></dt><dd>两方相克时，寻找中介使相克双方接成相生链。由第16课的连续箭头推出；需要盘中有可承接的中介和条件。</dd></dl><p>三条思路分别检查，各自可以指向不同因素。《穷通宝鉴》类逐月法侧重时令调候；月令格局法优先检视结构配合；扶抑法先看强弱证据。遇到不同建议，比较前提和副作用，保留分歧。</p></section>
-<section><h2 id="steps">推导步骤</h2><ol><li>先写可核对的结构，再给一个具体待解决问题。</li><li>选与该问题相符的思路，写候选、作用链和必要条件。</li><li>找相反证据及代价，注明何时暂缓。</li><li>需要比较时并列口径与前提，写出各自结论。</li></ol></section>
-<section><h2>图示</h2><figure><div class="diagram">强弱失衡 → 扶抑<br>寒暖燥湿 → 调候<br>两方相克 → 通关<br>每一支 → 候选＋条件＋反证</div><figcaption>按箭头逐步核对，每一步保留依据。</figcaption></figure></section>
-<section><h2>例题与标准答案</h2><p>局部练习：冬月，甲木受到庚金制约，壬水有支持。问：通关与调候各先查什么？</p><p class="answer">通关先查庚生壬、壬生甲能否承接；调候若判为寒重，则查火能否温暖及会不会受水制约。水可帮助通关，却可能加重该调候口径下的寒湿，需按具体目标分别记录。条件只给局部，扶抑暂不定。</p></section>
-<section><h2>客观练习</h2><p>每题 1 分，12 分达标。题目中的局部干支及完整四柱均为教学输入。</p><form class="assessment" data-assessment >
-<fieldset class="practice" id="q1" data-topic="识别" data-number="1">
-<legend>1. 先确认日主明显偏弱并查生扶，属于？（单选）</legend>
-<label><input type="radio" name="q1" ><span>通关</span></label>
-<label><input type="radio" name="q1" data-correct><span>扶抑</span></label>
-<label><input type="radio" name="q1" ><span>调候</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：扶抑。 目标是日主强弱。 <a href="#steps">回看课程</a></div>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第18课　扶抑第一步：先判断谁在支持日主</title>
+<link rel="stylesheet" href="../assets/course.css">
+<link rel="stylesheet" href="../assets/assessment.css">
+<script src="../assets/assessment.js" defer>
+</script>
+</head>
+<body>
+<main>
+<header>
+<p>
+<a href="advanced.html">进阶目录</a> · <a href="../outputs/八字分析课程-首页.html">首页</a>
+</p>
+<h1>第18课　扶抑第一步：先判断谁在支持日主</h1>
+</header>
+<div data-gate class="callout">
+<a href="foundation-exam.html">先通过基础考试</a>
+</div>
+<div data-advanced hidden>
+<section>
+<h2>学习目标</h2>
+<p>读完能给甲木分别列出支持、消耗和制约，再判断是否有足够证据讨论扶抑。</p>
+</section>
+<section>
+<h2>前置知识</h2>
+<p>第9课的令、根、助。第17课的格局名称暂放旁边，本课从具体字重新开始。</p>
+</section>
+<section>
+<h2>概念解释</h2>
+<p>你已经会把十神标出来。现在要问一个新问题：日主在这个组合里，获得的支持能否承受输出和制约？这里的<strong>身</strong>指日主，<strong>扶</strong>指增加生扶，<strong>抑</strong>指减少过多的支持，或让力量通过泄、耗、克发挥作用。<strong>扶抑</strong>就是先比较强弱证据，再提出调整方向的传统分析方法。</p>
+<p>以甲木为中心，水生木和木帮木属于支持；木生火时向外输出，称泄；木克土时要付出力量，称耗；金克木称制约。为了读盘要分这五类，因为同样“有一个字”，方向可以完全相反。水是生扶，土是财星却会耗甲，十神名字中的“财”本身不能说明对日主有利。</p>
+<p>
+<strong>偏强</strong>表示本课证据明显向支持侧集中；<strong>偏弱</strong>表示支持不足、泄耗克集中。它们是结构初判。支持和制约势均力敌或条件缺失，就写待定。这里采用普通扶抑入门口径，特殊从格等情形需要另有条件，本课不以它们解释例题。</p>
+</section>
+<section>
+<h2>推导步骤</h2>
+<div id="walk">
+<figure>
+<table>
+<caption>完整四柱（教学组合，未核历法）</caption>
+<tr>
+<th>年柱</th>
+<th>月柱</th>
+<th>日柱</th>
+<th>时柱</th>
+</tr>
+<tr>
+<td>庚申</td>
+<td>己卯</td>
+<td>甲寅</td>
+<td>丙寅</td>
+</tr>
+</table>
+<figcaption>按年、月、日、时排列；读者可直接在本节核对。</figcaption>
+</figure>
+<h3>第一遍只认字，不定结论</h3>
+<p>日柱甲寅，日主甲。月柱己卯，月令卯。申藏庚壬戊，卯藏乙，两寅各藏甲丙戊。明干另有庚、己、丙。先把这张清单写全，避免把申中的壬水漏掉。</p>
+<h3>第二遍逐项问“它对甲做什么”</h3>
+<p>卯月木旺，是季节支持；日支和时支寅都藏甲，卯藏乙，同木提供根。申中壬水生甲，但只藏于申，先作为辅助线索。反面有年干庚金克甲，庚又在申内有同字根；己土为甲所克，属耗；时干丙火由甲所生，属泄，丙在两寅内也有根。</p>
+<h3>第三遍比较，不能把每项都当一票</h3>
+<p>季节与两处寅根让支持侧集中，故本课先倾向偏强。但庚坐申有依据，丙也有根，必须留在反证栏。年申与两寅分别冲，增加根气作用需复核的条件；寅藏甲仍照列。初判来自季节、根及反证的组合，无法用“木有三个，所以赢了”替代。</p>
+<h3>第四遍才提出方向</h3>
+<p>若沿普通扶抑思路，先比较丙火泄木与庚金制木是否能承担调整任务，再查它们自身条件。这里得到的是候选方向，尚未判“所有火金土都喜”。增加火同时会克庚，改变制木通道；每个候选都要继续分析副作用。</p>
+</div>
+</section>
+<section>
+<h2>图示</h2>
+<div class="diagram">甲木 ← 水生／木助<br>甲木 → 火（泄）／土（耗）<br>金 → 克甲木<br>季节＋根＋支持与反证 → 初判 → 候选方向</div>
+</section>
+<section>
+<h2>例题与标准答案</h2>
+<figure>
+<table>
+<caption>完整四柱（教学组合，未核历法）</caption>
+<tr>
+<th>年柱</th>
+<th>月柱</th>
+<th>日柱</th>
+<th>时柱</th>
+</tr>
+<tr>
+<td>庚申</td>
+<td>乙酉</td>
+<td>甲午</td>
+<td>己巳</td>
+</tr>
+</table>
+<figcaption>按年、月、日、时排列；读者可直接在本节核对。</figcaption>
+</figure>
+<p>对照题：仍是甲木，为什么不能照抄上一盘偏强？</p>
+<div class="answer">
+<p>月令换为酉，金旺木受制。申藏庚壬戊，酉藏辛，午藏丁己，巳藏丙戊庚，四支均无甲乙木根。月干乙有同类帮助，但它也缺木根；申壬提供生扶线索，不能漏记。庚透且申巳有庚，己透且午有己，午巳火泄木。失令、无同类根、泄耗克集中，先倾向偏弱。普通扶抑优先检查水印、木比劫的支持条件；具体水木是否有效仍需看落点。</p>
+</div>
+</section>
+<section>
+<h2>客观练习</h2>
+<p>先用上方步骤逐项核对，再答题。15题每题1分，12分达标。</p>
+<form data-assessment class="assessment">
+<fieldset class="practice" data-topic="盘面定位" data-number="1">
+<legend>1. 甲木的日主从哪里读？</legend>
+<label>
+<input type="radio" name="q0" data-correct>
+<span>日柱天干</span>
+</label>
+<label>
+<input type="radio" name="q0">
+<span>年干</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“日柱天干”。分析中心先固定。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q2" data-topic="识别" data-number="2">
-<legend>2. 针对寒暖燥湿优先查什么？（单选）</legend>
-<label><input type="radio" name="q2" data-correct><span>调候</span></label>
-<label><input type="radio" name="q2" ><span>扶抑</span></label>
-<label><input type="radio" name="q2" ><span>按字数补齐</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：调候。 调候关注季节背景及全盘条件。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="盘面定位" data-number="2">
+<legend>2. 甲木见壬水是哪一侧？</legend>
+<label>
+<input type="radio" name="q1" data-correct>
+<span>生扶</span>
+</label>
+<label>
+<input type="radio" name="q1">
+<span>耗身</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“生扶”。水生木。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q3" data-topic="识别" data-number="3">
-<legend>3. 两方直接相克，寻找中间环节属于？（单选）</legend>
-<label><input type="radio" name="q3" ><span>调候</span></label>
-<label><input type="radio" name="q3" data-correct><span>通关</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：通关。 把对抗接入相生链。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="盘面定位" data-number="3">
+<legend>3. 甲木见己土是哪一侧？</legend>
+<label>
+<input type="radio" name="q2" data-correct>
+<span>耗</span>
+</label>
+<label>
+<input type="radio" name="q2">
+<span>生扶</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“耗”。木克土需要付出力量。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q4" data-topic="识别" data-number="4">
-<legend>4. 喜忌判断前必须明确什么？（单选）</legend>
-<label><input type="radio" name="q4" data-correct><span>目标和所用口径</span></label>
-<label><input type="radio" name="q4" ><span>符号数量</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：目标和所用口径。 同一因素可对不同目标产生不同作用。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="盘面定位" data-number="4">
+<legend>4. 庚申、己卯、甲寅、丙寅的月令？</legend>
+<label>
+<input type="radio" name="q3" data-correct>
+<span>卯</span>
+</label>
+<label>
+<input type="radio" name="q3">
+<span>寅</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“卯”。第二柱地支。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q5" data-topic="推导" data-number="5">
-<legend>5. 金克木时通关路径是哪条？（单选）</legend>
-<label><input type="radio" name="q5" ><span>金生火生木</span></label>
-<label><input type="radio" name="q5" data-correct><span>金生水生木</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：金生水生木。 水接金和木。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="盘面定位" data-number="5">
+<legend>5. 庚申、乙酉、甲午、己巳的月令？</legend>
+<label>
+<input type="radio" name="q4" data-correct>
+<span>酉</span>
+</label>
+<label>
+<input type="radio" name="q4">
+<span>午</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“酉”。第二柱地支。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q6" data-topic="推导" data-number="6">
-<legend>6. 木克土时通关路径是哪条？（单选）</legend>
-<label><input type="radio" name="q6" data-correct><span>木生火生土</span></label>
-<label><input type="radio" name="q6" ><span>木生水生土</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：木生火生土。 火承木并生土。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="判断步骤" data-number="6">
+<legend>6. 庚申、己卯、甲寅、丙寅中丙对甲？</legend>
+<label>
+<input type="radio" name="q5" data-correct>
+<span>泄</span>
+</label>
+<label>
+<input type="radio" name="q5">
+<span>生扶</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“泄”。木生火。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q7" data-topic="推导" data-number="7">
-<legend>7. 甲日主明显偏弱，扶抑优先检查哪些因素？（多选）</legend>
-<label><input type="checkbox" name="q7" data-correct><span>水生木</span></label>
-<label><input type="checkbox" name="q7" data-correct><span>木帮木</span></label>
-<label><input type="checkbox" name="q7" ><span>金克木</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：水生木、木帮木。 生助可作候选，作用还须复查。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="判断步骤" data-number="7">
+<legend>7. 庚申、己卯、甲寅、丙寅中甲有根吗？</legend>
+<label>
+<input type="radio" name="q6" data-correct>
+<span>两寅甲及卯乙提供根</span>
+</label>
+<label>
+<input type="radio" name="q6">
+<span>只有水才算根</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“两寅甲及卯乙提供根”。同五行是根。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q8" data-topic="推导" data-number="8">
-<legend>8. 偏强时哪三类属于扶抑候选方向？（多选）</legend>
-<label><input type="checkbox" name="q8" data-correct><span>泄</span></label>
-<label><input type="checkbox" name="q8" data-correct><span>耗</span></label>
-<label><input type="checkbox" name="q8" data-correct><span>制</span></label>
-<label><input type="checkbox" name="q8" ><span>再加同类帮扶</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：泄、耗、制。 分别检查条件。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="判断步骤" data-number="8">
+<legend>8. 庚申、乙酉、甲午、己巳四支有甲乙吗？</legend>
+<label>
+<input type="radio" name="q7" data-correct>
+<span>没有</span>
+</label>
+<label>
+<input type="radio" name="q7">
+<span>酉有乙</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“没有”。展开申酉午巳查表。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q9" data-topic="纠错" data-number="9">
-<legend>9. 缺水能否直接判需要水？（单选）</legend>
-<label><input type="radio" name="q9" ><span>能</span></label>
-<label><input type="radio" name="q9" data-correct><span>须先给问题与路径</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：须先给问题与路径。 元素缺失本身无法说明用途。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="判断步骤" data-number="9">
+<legend>9. 庚申、乙酉、甲午、己巳有支持线索吗？</legend>
+<label>
+<input type="radio" name="q8" data-correct>
+<span>乙帮甲及申壬生甲</span>
+</label>
+<label>
+<input type="radio" name="q8">
+<span>完全没有</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“乙帮甲及申壬生甲”。无根也要保留其他支持。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q10" data-topic="纠错" data-number="10">
-<legend>10. 冬月看火，能否直接确定全盘以火为用？（单选）</legend>
-<label><input type="radio" name="q10" ><span>能</span></label>
-<label><input type="radio" name="q10" data-correct><span>应核寒暖问题及火的条件</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：应核寒暖问题及火的条件。 季节入口不是最终结论。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="判断步骤" data-number="10">
+<legend>10. 为何庚坐申要保留在反证栏？</legend>
+<label>
+<input type="radio" name="q9" data-correct>
+<span>庚有同字根并克甲</span>
+</label>
+<label>
+<input type="radio" name="q9">
+<span>庚是木根</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“庚有同字根并克甲”。金克木。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q11" data-topic="纠错" data-number="11">
-<legend>11. 通关桥梁被强力克制如何写？（单选）</legend>
-<label><input type="radio" name="q11" ><span>桥梁必通</span></label>
-<label><input type="radio" name="q11" data-correct><span>说明受制，暂缓确认</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：说明受制，暂缓确认。 中介承接有条件。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="反例与迁移" data-number="11">
+<legend>11. 偏强后能判所有金都好？</legend>
+<label>
+<input type="radio" name="q10" data-correct>
+<span>还要查金的作用与副作用</span>
+</label>
+<label>
+<input type="radio" name="q10">
+<span>能</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“还要查金的作用与副作用”。候选要具体。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q12" data-topic="纠错" data-number="12">
-<legend>12. 扶抑与调候提出不同候选如何写？（单选）</legend>
-<label><input type="radio" name="q12" ><span>随机合并</span></label>
-<label><input type="radio" name="q12" data-correct><span>分别保留各自证据与代价</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：分别保留各自证据与代价。 目标不同可造成差异。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="反例与迁移" data-number="12">
+<legend>12. 寅申冲后怎么列藏干？</legend>
+<label>
+<input type="radio" name="q11" data-correct>
+<span>寅甲照列再复核作用</span>
+</label>
+<label>
+<input type="radio" name="q11">
+<span>删寅甲</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“寅甲照列再复核作用”。事实表保持可查。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q13" data-topic="迁移" data-number="13">
-<legend>13. 金水木链缺水，下一步？（单选）</legend>
-<label><input type="radio" name="q13" ><span>通关已完成</span></label>
-<label><input type="radio" name="q13" data-correct><span>标缺承接节点</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：标缺承接节点。 规则箭头需要盘面支持。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="反例与迁移" data-number="13">
+<legend>13. 若季节与根支持、制约证据相反？</legend>
+<label>
+<input type="radio" name="q12" data-correct>
+<span>列依据允许待定</span>
+</label>
+<label>
+<input type="radio" name="q12">
+<span>强选一边</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“列依据允许待定”。待定须指出冲突证据。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q14" data-topic="迁移" data-number="14">
-<legend>14. 冬月局部信息不足，哪些判断可先列？（多选）</legend>
-<label><input type="checkbox" name="q14" data-correct><span>已知季节背景</span></label>
-<label><input type="checkbox" name="q14" data-correct><span>可检查的条件假设</span></label>
-<label><input type="checkbox" name="q14" ><span>全盘喜忌唯一答案</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：已知季节背景、可检查的条件假设。 已知事实与假设可以记录。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="反例与迁移" data-number="14">
+<legend>14. 普通扶抑面对明显偏弱甲木先检查？</legend>
+<label>
+<input type="radio" name="q13" data-correct>
+<span>水木的支持条件</span>
+</label>
+<label>
+<input type="radio" name="q13">
+<span>再增金制木</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“水木的支持条件”。目标先补支持。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<fieldset class="practice" id="q15" data-topic="迁移" data-number="15">
-<legend>15. 同叫用神但一方指月令格局，另一方指补偏，怎么比较？（单选）</legend>
-<label><input type="radio" name="q15" ><span>按同义合并</span></label>
-<label><input type="radio" name="q15" data-correct><span>先标术语含义再比结论</span></label>
-<div class="answer" hidden><strong></strong> 标准答案：先标术语含义再比结论。 问题不同，名称相同。 <a href="#steps">回看课程</a></div>
+<fieldset class="practice" data-topic="反例与迁移" data-number="15">
+<legend>15. 做对术语题后怎样自检？</legend>
+<label>
+<input type="radio" name="q14" data-correct>
+<span>指出盘中具体字与方向</span>
+</label>
+<label>
+<input type="radio" name="q14">
+<span>只背答案</span>
+</label>
+<div class="answer" hidden>
+<strong>
+</strong> 标准答案为“指出盘中具体字与方向”。判断需要能回指盘面。 <a href="#walk">回看完整推导</a>
+</div>
 </fieldset>
-<div class="assessment-actions"><button type="submit">交卷并查看解析</button><button type="reset">清空作答</button></div>
-<div class="callout" data-result tabindex="-1" aria-live="polite"></div></form></section>
-<section><h2>答案解析</h2><p>交卷后在各题下方查看标准答案和推导依据。错题回看本课步骤，24 小时后遮住例题重做，48 小时后再次复测。</p></section>
-<section><h2>本课小结与记忆法</h2><div class="memory">先定问题，再选思路；每个候选都写条件。</div><p><a href="advanced.html">进阶目录与依赖顺序</a></p></section></div>
-</main></body></html>
+<button type="submit">交卷看答案</button> <button type="reset">重做</button>
+<div data-result tabindex="-1" aria-live="polite">
+</div>
+</form>
+</section>
+<section>
+<h2>答案解析</h2>
+<p>交卷后逐题显示依据和复习入口。答对但说不出盘中哪个字支持答案时，回到完整推导，遮住结论重新指认。</p>
+</section>
+<section>
+<h2>本课小结与记忆法</h2>
+<div class="memory">先认日主，再列两侧；先比较依据，再挑具体候选。</div>
+<p>一分钟复述按“字在哪里—属于什么关系—条件怎样—能说到哪一步”进行。24小时后重做错题，48小时后换盘核对。</p>
+</section>
+<p>
+<a href="advanced.html">继续学习下一课</a>
+</p>
+</div>
+</main>
+</body>
+</html>
